@@ -1,0 +1,33 @@
+{
+ "n": 3550,
+ "name": "Street Photography Shoot Planner",
+ "function": "plans a street frames session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#e2e8f0",
+ "layout": "bench",
+ "port": 35500,
+ "defaults": [
+  300.0,
+  6.0,
+  5.0,
+  15.0
+ ],
+ "result": [
+  34.5,
+  50.0,
+  4.5,
+  521.74
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"34\" width=\"26\" height=\"72\" fill=\"#e2e8f0\"/><rect x=\"50\" y=\"18\" width=\"26\" height=\"88\" fill=\"#e2e8f0\" opacity=\".7\"/><rect x=\"84\" y=\"46\" width=\"24\" height=\"60\" fill=\"#e2e8f0\" opacity=\".5\"/></svg>"
+}
